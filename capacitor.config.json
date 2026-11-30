@@ -1,0 +1,6 @@
+{
+  "appId": "th.ac.kmitl.ecc",
+  "appName": "KMITL ECC",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
